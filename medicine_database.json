@@ -1,0 +1,45 @@
+{
+  "paracetamol": {
+    "uses": [
+      "Fever",
+      "Headache",
+      "Body pain"
+    ],
+    "how_it_works": "Reduces pain and lowers body temperature.",
+    "side_effects": [
+      "Nausea",
+      "Skin rash (rare)"
+    ],
+    "warnings": [
+      "Avoid overdose",
+      "High doses may damage the liver"
+    ],
+    "age_guidance": {
+      "child": "Use pediatric dosage only.",
+      "adult": "Use as directed.",
+      "senior": "Consult doctor if liver disease exists."
+    }
+  },
+
+  "ibuprofen": {
+    "uses": [
+      "Pain",
+      "Inflammation",
+      "Fever"
+    ],
+    "how_it_works": "Reduces inflammation and pain.",
+    "side_effects": [
+      "Stomach irritation",
+      "Nausea"
+    ],
+    "warnings": [
+      "Avoid if stomach ulcer exists",
+      "Take after food"
+    ],
+    "age_guidance": {
+      "child": "Only under proper dosage guidance.",
+      "adult": "Use as directed.",
+      "senior": "Use carefully due to kidney risks."
+    }
+  }
+}
